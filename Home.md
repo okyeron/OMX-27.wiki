@@ -1,6 +1,7 @@
 ØMX-27 is a DIY hardware MIDI controller and sequencer with RGB LED backlit mechanical key switches.
 
-### Features
+## Features
+
 * 27 RGB backlit mechanical key switches
 * 5 Potentiometers
 * 1 Encoder (w/ switch)

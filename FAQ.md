@@ -1,13 +1,13 @@
 # FAQ
 
 Q: What key switches are recommended?  
-A: Cherry MX RGB switches are recommended and are linked in the [BOM](<BOM.md>). Different varieties are available (Red, Brown, etc.)  
+A: Cherry MX RGB switches are recommended and are linked in the [BOM.md](../blob/main/BOM.md). Different varieties are available (Red, Brown, etc.)  
 
 Q: Can I use other keyswitches?  
 A: Yes - as long as they have the same footprint as Cherry MX switches and a window/opening for the LED to shine through. Low profile keys like the Cherry Low Profile or Kailh Choc switches have a different footprint and will not work.  
 
 Q: What about recommended Keycaps?  
-A: Also listed in the [BOM](<BOM.md>). You want an MX stem cap, with translucency or a window for the LED to shine through. DSA profile caps work well.  
+A: Also listed in the [BOM.md](../blob/main/BOM.md). You want an MX stem cap, with translucency or a window for the LED to shine through. DSA profile caps work well.  
 
 Q: Does this project require soldering?  
 A: Yes. Thru-hole soldering is required along with some easy SMD (LEDs and jacks).  

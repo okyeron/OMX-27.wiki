@@ -19,4 +19,4 @@ Q: Can I get the Gerbers or order the pcbs myself?
 A: No. Not sure about open sourcing yet.  
 
 Q: Can I get some of those windowed keycaps you're using?  
-A: [Yes](https://pimpmykeyboard.com/dsa-dolch-keyset-two-shot/). 
+A: [Here](https://pimpmykeyboard.com/dsa-dolch-keyset-two-shot/). Or I will likely have sets for sale.

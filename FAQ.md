@@ -13,10 +13,8 @@ Q: Does this project require soldering?
 A: Yes. Thru-hole soldering is required along with some easy SMD (LEDs and jacks).  
 
 Q: What's with these LEDs?  
-A: This project uses SK6812-MINI-E reverse mount LEDs. They are somewhat hard to find, so I'll try to offer them included with kits. They are easy to solder, even if you've not done much SMD.  
+A: This project uses SK6812-MINI-E reverse mount LEDs. They are somewhat hard to find, so they are included with kits. They are easy to solder, even if you've not done much SMD.  
 
 Q: Can I get the Gerbers or order the pcbs myself?  
-A: No. Not sure about open sourcing yet.  
+A: No. The hardware is not open source.  
 
-Q: Can I get some of those windowed keycaps you're using?  
-A: [Here](https://pimpmykeyboard.com/dsa-dolch-keyset-two-shot/). Or I will likely have sets for sale.

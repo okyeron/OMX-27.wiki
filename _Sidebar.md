@@ -9,10 +9,10 @@
      - [[Organelle Mother]]
 - [[Arpeggiator]]
 - [[MidiFX]]
+- [[Note Select]]
+- [[Step Record]]
+- [[Pattern Parameters]]
 
-- [[X]]
-     - X
-     - X
 - [[MIDI AB Switch]]
 - [[FAQ]]
         

@@ -1,5 +1,4 @@
 - [[Home]]
-- [[Features]]
 - [[Modes]]
      - [[MIDI Keyboard]]
      - [[Chords]]
@@ -8,16 +7,13 @@
      - [[Grids Sequencer]]
      - [[Euclidian Sequencer]]
      - [[Organelle Mother]]
-- [[X]]
-- [[X]]
-     - X
-     - X
-- [[X]]
-     - X
-     - X
+- [[Arpeggiator]]
+- [[MidiFX]]
+
 - [[X]]
      - X
      - X
+- [[MIDI AB Switch]]
 - [[FAQ]]
         
 

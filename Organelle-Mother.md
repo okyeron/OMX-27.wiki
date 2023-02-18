@@ -1,12 +1,5 @@
-* 27 RGB backlit mechanical key switches
-* 5 Potentiometers
-* 1 Encoder (w/ switch)
-* OLED display (32x128)
-* USB-MIDI
-* Hardware MIDI Out (1/8" minijack, Type A/B switchable)
-* CV pitch and CV Gate outputs
-* Teensy microcontroller
+Pretty much the same as MI, but with the following tweaks for Organelle Mother on norns/fates/raspberry-pi.
 
-Power/data from micro-USB into Teensy on right-hand side.
+- AUX key sends CC 25 (127 on press, 0 on release)
+- Encoder turn sends CC 28 (127 on CW, 0 on CCW)
 
-Hardware MIDI output has a toggle switch to allow you to swap between **A** - 'Arturia/Novation' (tip is current source) and **B** - 'Korg/Makenoise' (ring is current source) standards. Keyplate is labelled such.

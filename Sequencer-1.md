@@ -43,3 +43,4 @@ Parameters:
 - `LEN`: pattern length  
 - `RATE`: default note length (1/64th to whole note)  
 - `CV`: enable to send CV from this pattern   
+

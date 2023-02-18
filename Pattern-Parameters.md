@@ -1,4 +1,4 @@
-### Pattern Parameters
+## Pattern Parameters
 
 Long press Pattern Key to enter Pattern Params Mode.
 

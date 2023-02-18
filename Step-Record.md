@@ -1,4 +1,4 @@
-### Step Record
+## Step Record
 
 (SH-101-ish style note entry)
 

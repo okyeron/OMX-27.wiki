@@ -1,6 +1,5 @@
-## MI - MIDI
+## MI - MIDI Keyboard
 
-MIDI Keyboard. 
 
 AUX Shortcut keys: 
 - Holding AUX lets you quickly edit the selected parameter  

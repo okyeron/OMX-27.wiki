@@ -1,4 +1,4 @@
-### Note Select / Step Parameters
+## Note Select / Step Parameters
 
 Long press a step key to enter this mode. Here you can change the note values (note number, velocity, note length and octave), set CC parameter-lock values with the knobs, and set step parameters (step events, step probability, trig conditions).
 

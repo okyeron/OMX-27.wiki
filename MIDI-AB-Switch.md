@@ -1,4 +1,4 @@
-# MIDI Switch for the mini TRS output jack connection
+# Switch for the TRS MIDI output jack 
 
 A hardware switch on the device will let you swap between Type-A and Type-B for the hardware MIDI TRS output jack.
 

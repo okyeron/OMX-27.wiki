@@ -1,4 +1,4 @@
-- [[Home]]
+[[Home]]
 - [[Modes]]
      - [[MIDI Keyboard]]
      - [[Chords]]

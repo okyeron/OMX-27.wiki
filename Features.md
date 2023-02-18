@@ -1,5 +1,3 @@
-## Features
-
 * 27 RGB backlit mechanical key switches
 * 5 Potentiometers
 * 1 Encoder (w/ switch)

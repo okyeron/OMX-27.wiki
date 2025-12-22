@@ -13,7 +13,7 @@
 - [[Step Record]]
 - [[Pattern Parameters]]
 
-- [[MIDI AB Switch]]
+- [[MIDI A-B Switch]]
 - [[FAQ]]
         
 

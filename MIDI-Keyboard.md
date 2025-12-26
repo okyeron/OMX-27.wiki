@@ -43,7 +43,7 @@ Page 4:
 
 Page 5:
 - `CC` : press the encoder to enter the CC configuration submode.
-
+- `CLK` : send clock always?
 
 #### Musical Scales
 

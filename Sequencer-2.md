@@ -1,6 +1,8 @@
 ## S2 - Sequencer 2
 
-Step sequencer - All patterns active.
+Step sequencer - Same as S1, but with all eight patterns active at the same time.
+
+See [the Sequencer 1 page](../Sequencer-1) for details on Layout, Step Recording, Pattern Parameters, etc.  
 
 Keys/Commands:   
  - AUX is Start/Stop  

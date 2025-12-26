@@ -1,19 +1,19 @@
 # FAQ
 
 Q: What key switches are recommended?  
-A: Cherry MX RGB switches are recommended and are linked in the [BOM.md](../blob/main/BOM.md). Different varieties are available (Red, Brown, etc.)  
+A: Version 3 uses a dual footprint for either Cherry MX RGB or Kailh Choc V1 switches. These are linked in the [BOM](../BOM).
 
 Q: Can I use other keyswitches?  
-A: Yes - as long as they have the same footprint as Cherry MX switches and a window/opening for the LED to shine through. Low profile keys like the Cherry Low Profile or Kailh Choc switches have a different footprint and will not work.  
+A: Yes - as long as they have the same footprint as Cherry MX or Kailh Choc V1 switches with a window/opening for the LED to shine through. 
+
+Q: What about Kaihl Choc V2 switches?  
+A: Choc V2 are __not compatible__. They have a different footprint.
 
 Q: What about recommended Keycaps?  
-A: Also listed in the [BOM.md](../blob/main/BOM.md). You want an MX stem cap, with translucency or a window for the LED to shine through. DSA profile caps work well.  
+A: These are listed in the [BOM](../BOM). You want an MX stem cap or one for Choc v1, with translucency or a window for the LED to shine through.
 
 Q: Does this project require soldering?  
-A: Yes. Thru-hole soldering is required along with some easy SMD (LEDs and jacks).  
-
-Q: What's with these LEDs?  
-A: This project uses SK6812-MINI-E reverse mount LEDs. They are somewhat hard to find, so they are included with kits. They are easy to solder, even if you've not done much SMD.  
+A: Yes. Thru-hole soldering is required (potentiometers, encoder, and switches)
 
 Q: Can I get the Gerbers or order the pcbs myself?  
 A: No. The hardware is not open source.  
